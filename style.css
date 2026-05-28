@@ -1,0 +1,125 @@
+* {
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+  margin: 0;
+  padding: 0;
+  font-family: 'Helvetica Neue', sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #a92727;
+    color: #f2f2f2;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 10;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    
+}
+
+.logo {
+    font-size: 3vh;
+    font-weight: bold;
+    text-decoration: underline;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.logo a {
+    color: #f2f2f2;
+}
+
+.nav-links li {
+    margin: 0 5px;
+}
+
+.nav-links li a {
+    font-size: 2.2vh;
+    color: #f2f2f2;
+    text-decoration: none;
+    padding: 8px 10px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    background-color: #f2f2f2;
+    color: #a92727;
+    border-radius: 4px;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 100px 50px 50px 50px; 
+}
+
+#home {
+    /* background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80'); */
+    background-size: cover;
+    background-position: center;
+    color: #f2f2f2;
+    background-color: rgba(184, 22, 22, 0.676); /* Semi-transparent overlay */
+}
+
+#home h1 {
+    padding-left: 20px;
+    font-size: 5vh;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#home p {
+    font-size: 18px;
+    padding-left: 20px;
+    padding-top: 1vh;
+}
+
+#about {
+    background-color: #dfae6af7;
+    flex-direction: column;
+    text-align: center;
+}
+
+#about h1 {
+    color: #a92727;
+    font-size: 5vh;
+}
+
+
+
+
+
+@media screen and (max-width: 500) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background-color: #a92727; /* Menggunakan variabel warna */
+        width: 100%;
+        text-align: center;
+        padding-bottom: 20px;
+    }
+
+    .nav-links.tampil {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin: 15px 0;
+    }
+
+    .burger {
+        display: block;
+    }
+}
